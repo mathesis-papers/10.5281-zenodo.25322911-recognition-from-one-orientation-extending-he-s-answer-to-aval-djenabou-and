@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 67387,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8d72ea11920282498f4ca523ceb6bba94f478830fe9e115b67c6a9767f9d1692",
+      "sha256": "8d72ea11920282498f4ca523ceb6bba94f478830fe9e115b67c6a9767f9d1692"
+    },
+    "source": {
+      "bytes": 9532,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "97a99cae8ff439fbfb38b1ca36cc6ebf682717b8444889edda978c395e370666",
+      "sha256": "97a99cae8ff439fbfb38b1ca36cc6ebf682717b8444889edda978c395e370666"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend He (2026)'s answer to Question 5.5 of Aval, Djenabou and McNamara (2023, Section 5.4, p. 613), which asks whether the multiset of chromatic quasisymmetric functions over all orientations determines a finite undirected tree. One highest ascent coefficient distinguishes an outward orientation among all orientations of trees. We extend recognition by a single full chromatic quasisymmetric function to forests with every component oriented away from a root, even among orientations of arbitrary finite simple graphs.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25322911",
+    "current_version": 2,
+    "doi": "10.5281/zenodo.25322912",
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 67387,
+      "sha256": "8d72ea11920282498f4ca523ceb6bba94f478830fe9e115b67c6a9767f9d1692",
+      "url": "/api/v1/collected-papers/aval-djenabou-mcnamara-2023-orientation-multiset/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T17:32:45.039862159Z",
+    "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+    "repository_name": "10.5281-zenodo.25322911-recognition-from-one-orientation-extending-he-s-answer-to-aval-djenabou-and",
+    "source": {
+      "bytes": 9532,
+      "sha256": "97a99cae8ff439fbfb38b1ca36cc6ebf682717b8444889edda978c395e370666",
+      "url": "/api/v1/collected-papers/aval-djenabou-mcnamara-2023-orientation-multiset/files/source?version=2"
+    },
+    "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T17:32:45.039862159Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+  }
+}

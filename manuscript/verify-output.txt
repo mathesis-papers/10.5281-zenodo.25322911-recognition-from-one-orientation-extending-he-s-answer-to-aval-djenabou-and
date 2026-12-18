@@ -1,0 +1,10 @@
+n=1: 1 labelled trees, 1 shapes, 1 orientations; no collisions
+n=2: 1 labelled trees, 1 shapes, 2 orientations; no collisions
+n=3: 3 labelled trees, 1 shapes, 12 orientations; no collisions
+n=4: 16 labelled trees, 2 shapes, 128 orientations; no collisions
+n=5: 125 labelled trees, 3 shapes, 2000 orientations; no collisions
+All 2143 orientations satisfy the source-exponent identity.
+n=1: 1 oriented simple graphs; 1 outward forest types uniquely recognized
+n=2: 3 oriented simple graphs; 2 outward forest types uniquely recognized
+n=3: 27 oriented simple graphs; 4 outward forest types uniquely recognized
+n=4: 729 oriented simple graphs; 9 outward forest types uniquely recognized

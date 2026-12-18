@@ -1,0 +1,250 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+      },
+      "lineage": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:s1",
+      "macros": {
+        "\\OCQ": "\\mathcal{M}",
+        "\\colors": "\\mathbb{Z}_{>0}",
+        "\\poset": "P(#1,#2)"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "scope": "in_scope",
+      "statement": "For finite, nonempty, simple undirected trees $T$ and $T'$, if\n$\\OCQ(T)=\\OCQ(T')$, then $T\\cong T'$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+      "toolchain": null,
+      "version": 2,
+      "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+      },
+      "lineage": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:s2",
+      "macros": {
+        "\\OCQ": "\\mathcal{M}",
+        "\\colors": "\\mathbb{Z}_{>0}",
+        "\\poset": "P(#1,#2)"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "scope": "in_scope",
+      "statement": "The largest exponent of $x_1$ in any monomial of $F_D$ with nonzero\ncoefficient is the number of sources of $D$. This exponent is $1$ if and\nonly if $D$ is outward from a root.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+      "toolchain": null,
+      "version": 2,
+      "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+      },
+      "lineage": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:s3",
+      "macros": {
+        "\\OCQ": "\\mathcal{M}",
+        "\\colors": "\\mathbb{Z}_{>0}",
+        "\\poset": "P(#1,#2)"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "scope": "in_scope",
+      "statement": "Let $D$ be an outward orientation of a finite tree $T$ and let $D'$ be\nany orientation of a finite tree $T'$. If $F_D=F_{D'}$, then $D$ and $D'$\nare isomorphic as directed trees.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+      "toolchain": null,
+      "version": 2,
+      "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+      },
+      "lineage": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:s4",
+      "macros": {
+        "\\OCQ": "\\mathcal{M}",
+        "\\colors": "\\mathbb{Z}_{>0}",
+        "\\poset": "P(#1,#2)"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "scope": "in_scope",
+      "statement": "The set $\\{F_D:D\\text{ orients }T\\}$, with repetitions discarded,\ndetermines the undirected tree $T$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+      "toolchain": null,
+      "version": 2,
+      "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:2:s5",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+      },
+      "lineage": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:s5",
+      "macros": {
+        "\\OCQ": "\\mathcal{M}",
+        "\\colors": "\\mathbb{Z}_{>0}",
+        "\\poset": "P(#1,#2)"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "scope": "in_scope",
+      "statement": "Let $D$ be an orientation of a finite nonempty forest, with every component\noutward from a root. If $E$ is an orientation of a finite simple graph and\n$X_E=X_D$, then $E\\cong D$ as directed graphs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+      "toolchain": null,
+      "version": 2,
+      "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+      },
+      "lineage": "collected:aval-djenabou-mcnamara-2023-orientation-multiset:s6",
+      "macros": {
+        "\\OCQ": "\\mathcal{M}",
+        "\\colors": "\\mathbb{Z}_{>0}",
+        "\\poset": "P(#1,#2)"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "scope": "in_scope",
+      "statement": "For finite nonempty undirected forests, the set of chromatic quasisymmetric\nfunctions over all orientations is a complete isomorphism invariant, even\nwhen compared with the corresponding set for an arbitrary finite simple graph.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+      "toolchain": null,
+      "version": 2,
+      "work": "aval-djenabou-mcnamara-2023-orientation-multiset"
+    }
+  ]
+}

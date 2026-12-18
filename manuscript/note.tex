@@ -1,0 +1,272 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Chromatic quasisymmetric functions; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Recognition from one orientation:\\ extending He's answer to Aval, Djenabou and McNamara}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+\newcommand{\colors}{\mathbb{Z}_{>0}}
+\newcommand{\OCQ}{\mathcal{M}}
+\newcommand{\poset}[2]{P(#1,#2)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend the answer of He (2026)~\cite{He} to Question~5.5 of Aval,
+Djenabou and McNamara (2023) \cite[\S5.4, p.~613]{ADM}, which asks whether
+the multiset of chromatic quasisymmetric functions over all orientations
+determines a finite undirected tree. One highest ascent coefficient
+distinguishes an outward orientation among all orientations of trees.
+We extend recognition by a single full chromatic quasisymmetric function
+to forests with every component oriented away from a root, even among
+orientations of arbitrary finite simple graphs.
+\end{abstract}
+
+\section{The orientation multiset}
+For a finite, nonempty, simple undirected tree $T$ and an orientation $D$ of
+its edges, a proper coloring is a map $c:V(T)\to\colors$ with distinct
+colors on adjacent vertices. An arc $u\to v$ is an ascent when $c(u)<c(v)$;
+write $a_D(c)$ for the number of ascents. Following
+\cite[Definition~2.1]{ADM}, put
+\[
+  X_D(\mathbf{x},t)=\sum_{c\ \text{proper}} t^{a_D(c)}\prod_{v\in V(T)}x_{c(v)},
+  \qquad \OCQ(T)=\{\!\{X_D(\mathbf{x},t):D\text{ orients }T\}\!\}.
+\]
+The variables $\mathbf{x}=(x_1,x_2,\ldots)$ commute; equality is coefficientwise.
+Each orientation contributes one entry, including when several orientations
+give the same function. All orientations of a tree are acyclic.
+
+\begin{theorem}\label{thm:main}
+For finite, nonempty, simple undirected trees $T$ and $T'$, if
+$\OCQ(T)=\OCQ(T')$, then $T\cong T'$.
+\end{theorem}
+
+\section{Detecting an outward orientation}
+For an orientation $D$ of a tree with $m$ edges, write
+$F_D(\mathbf{x})=[t^m]X_D(\mathbf{x},t)$, where brackets denote coefficient
+extraction. This is the sum of the coloring monomials for which the color
+strictly increases along every arc. Assigning distinct colors in a
+topological order (with each arc directed from earlier to later) makes
+every arc an ascent. Thus $F_D\ne0$ and $m$ is the degree in $t$ of $X_D$.
+A \emph{source} is a vertex with no incoming arcs. An orientation is
+\emph{outward from $r$} if its edges point away from $r$ on the unique paths
+starting at $r$.
+
+\begin{lemma}\label{lem:sources}
+The largest exponent of $x_1$ in any monomial of $F_D$ with nonzero
+coefficient is the number of sources of $D$. This exponent is $1$ if and
+only if $D$ is outward from a root.
+\end{lemma}
+
+\begin{proof}
+Only sources can receive color $1$: a predecessor would require a smaller
+positive color. Give all sources color $1$ and the remaining vertices distinct
+colors $2,3,\ldots$ in topological order. No arc enters a source, so this
+coloring attains the bound. The number of minimal elements is a known
+invariant of the strict order enumerator \cite[Proposition~3.3]{HT}.
+Gillespie, Pappe and Salois use the source-color argument to study symmetry
+\cite[proof of Lemma~4.2]{GPS}.
+
+An outward orientation has exactly one source. Conversely, suppose $r$ is
+the only source. From any other vertex, following incoming arcs backwards
+ends at $r$, because the directed graph is finite and acyclic. Reversing
+the path gives a directed path from $r$ to that vertex. Since the paths in
+a tree are unique, every edge points away from $r$. For the one-vertex tree
+this gives $m=0$ and $F_D=\sum_{i\geq1}x_i$.
+\end{proof}
+
+For a rooted tree $(T,r)$, let $\poset{T}{r}$ be the ancestor poset: $u\le v$
+if $u$ lies on the path from $r$ to $v$. Its strict order quasisymmetric
+function $\Gamma^{<}(\poset{T}{r},\mathbf{x})$ sums the monomials
+$\prod_v x_{c(v)}$ over maps to $\colors$ satisfying $c(u)<c(v)$ whenever
+$u<v$ in the poset. For $D$ outward from $r$, increasing along the arcs is
+equivalent to increasing on all strict comparisons, by transitivity along
+paths. Hence $F_D=\Gamma^{<}(\poset{T}{r},\mathbf{x})$. Alexandersson and
+Sulzgruber use this identification to distinguish orientations already known
+to be outward \cite[arXiv version, Proposition~8.2]{AS}. Lemma~\ref{lem:sources} recognizes
+them from $F_D$ alone.
+
+\begin{proposition}\label{prop:single}
+Let $D$ be an outward orientation of a finite tree $T$ and let $D'$ be
+any orientation of a finite tree $T'$. If $F_D=F_{D'}$, then $D$ and $D'$
+are isomorphic as directed trees.
+\end{proposition}
+\begin{proof}
+The largest exponent of $x_1$ is $1$, so by Lemma~\ref{lem:sources},
+$D'$ is outward from a vertex $r'$ of $T'$. Thus
+\[
+ \Gamma^{<}(\poset{T}{r},\mathbf{x})=\Gamma^{<}(\poset{T'}{r'},\mathbf{x}).
+\]
+Both posets are finite rooted trees in the sense of Hasebe and Tsujie:
+they use the ancestor order with the root as minimum. Their
+Theorem~1.3~\cite{HT} gives a poset isomorphism. It preserves cover
+relations in both directions, and their directed cover graphs are $D$ and $D'$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Choose one outward orientation $D$ of $T$. Equality of the multisets
+provides an orientation $D'$ of $T'$ with $X_D=X_{D'}$. The common degree
+in $t$ gives $F_D=F_{D'}$, and Proposition~\ref{prop:single} applies.
+\end{proof}
+
+\begin{corollary}\label{cor:set}
+The set $\{F_D:D\text{ orients }T\}$, with repetitions discarded,
+determines the undirected tree $T$.
+\end{corollary}
+\begin{proof}
+Choose an outward orientation of $T$ and match its coefficient in the
+other set. Apply Proposition~\ref{prop:single}.
+\end{proof}
+
+He~\cite{He} proves Corollary~\ref{cor:set} and its forest extension by
+minimizing the largest first-color exponent over the set of leading
+coefficients. The same single-coefficient proposition holds for inward orientations. Reverse the color
+order on each finite palette and reverse every arc to reduce to the
+outward case. This establishes Conjectures~1.1 and~1.2 of \cite{ADM} on
+comparisons in which one of the trees has all edges directed away from,
+or toward, a single root. Conjecture~1.3 restricted to uniformly strict or
+uniformly weak edges is Hasebe and Tsujie's Theorem~1.3. Comparisons of
+arbitrary orientations or mixed edge labels remain open here.
+The principal-specialization questions (Conjectures~5.1--5.3 of \cite{ADM})
+have different information requirements. Summing the entries of the multiset
+gives $(1+t)^m X_T(\mathbf{x})$, where $X_T$ is Stanley's chromatic symmetric
+function \cite[Colmenarejo--Klein, Theorem~3.13]{CK}.
+
+\section{Recognition of rooted forests}
+For an acyclic orientation $D$ of a finite simple graph, define $F_D$ as
+its top ascent coefficient as before. The first paragraph of the proof of
+Lemma~\ref{lem:sources} applies to every such orientation. In a forest
+with $c$ connected components, there are at least $c$ sources. Equality
+holds precisely when every component is outward from some root, by the
+second part of the lemma applied to each component.
+
+\begin{theorem}\label{thm:forest}
+Let $D$ be an orientation of a finite nonempty forest, with every component
+outward from a root. If $E$ is an orientation of a finite simple graph and
+$X_E=X_D$, then $E\cong D$ as directed graphs.
+\end{theorem}
+\begin{proof}
+Specialize $t=1$ and $x_1=\cdots=x_k=1$, with all other variables zero,
+to obtain the ordinary chromatic polynomial. Its degree is the number
+$n$ of vertices and its coefficient of $k^{n-1}$ is minus the number $m$
+of edges, by inclusion-exclusion on monochromatic edges. The value at $2$
+is $2^c$ for the forest. A graph with this positive value is bipartite,
+and each connected component has exactly two proper $2$-colorings.
+Thus the graph of $E$ has the same $n,m,c$. Since $m=n-c$, it is a forest:
+each connected component has at least its number of vertices minus one
+edges, with equality precisely for a tree.
+
+Now $F_E=F_D$, and their largest first-color exponents agree. The number
+for $D$ is $c$, so each component of $E$ is outward as well. Let $P$ and
+$Q$ be the reachability posets of $D$ and $E$. Then
+$\Gamma^{<}(P,\mathbf{x})=\Gamma^{<}(Q,\mathbf{x})$.
+Adjoin a new minimum below every element of each poset. Both resulting
+posets are rooted trees. The new vertex is joined to exactly the component
+roots. On the monomial quasisymmetric basis $M_\alpha$, adjoining this
+minimum sends $M_\alpha$ to $M_{(1,\alpha)}$: its color is strictly smaller
+than all colors on the old poset, so appending a new smallest color
+preserves each coefficient. The enlarged posets have equal strict order
+enumerators. By Hasebe and Tsujie's Theorem~1.3 they are isomorphic.
+Deleting their unique minima recovers an isomorphism of $P$ and $Q$,
+hence of $D$ and $E$.
+\end{proof}
+
+\begin{corollary}\label{cor:forest}
+For finite nonempty undirected forests, the set of chromatic quasisymmetric
+functions over all orientations is a complete isomorphism invariant, even
+when compared with the corresponding set for an arbitrary finite simple graph.
+\end{corollary}
+\begin{proof}
+Choose an orientation outward in every component of the forest and match
+its function in the second set. Theorem~\ref{thm:forest} applies.
+Isomorphisms preserve all these functions by transporting colorings.
+\end{proof}
+
+He's forest result also follows from the argument. In the set of leading
+coefficients, the minimum of the maximum first-color exponent is the
+component count $c$. Choose a coefficient attaining that minimum and
+use the adjoining-minimum construction in the proof of
+Theorem~\ref{thm:forest}. Hence the set of leading coefficients determines
+a forest among forests, including its number of components. The empty
+forest is identified by its sole coefficient $1$.
+
+\section{Verification}
+The pinned Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176}{\nolinkurl{AvalOrientationMultiset.result}}
+proves Theorem~\ref{thm:main}, indexing colors from zero and representing
+each function by its counts at every ascent number and finitely supported
+monomial profile. The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L165}{\nolinkurl{paperMultiset_eq_iff}}
+equates equality of those multisets with equality of the tables over all
+finite alphabet sizes. The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/OrientationCoefficients.lean#L484}{\nolinkurl{Orientation.isGreatest_first_exponent_top}}
+proves the source-exponent identity for acyclic underlying graphs using
+finite color profiles. In the same file, \nolinkurl{Orientation.matching_orientation}
+recognizes the matching outward orientation from equality of full coefficient
+tables. The declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/RootedColoringPolynomial.lean#L653}{\nolinkurl{rootedCompleteness}}
+recovers the rooted ancestor order from equality of strict rooted coefficient
+tables. Proposition~\ref{prop:single} uses the strict coefficient alone.
+The forest extension and set variants are written proofs.
+A separate finite check uses all 2,143 orientations
+of labelled trees on one to five vertices, with as many colors as vertices.
+The source-exponent identity holds throughout. At each order the full
+multisets and the outward top-coefficient multisets both separate the
+nonisomorphic trees on that alphabet.
+The forest recognition theorem is also checked on all 760 orientations
+of simple labelled graphs on one to four vertices. On the palette of size
+equal to the vertex count, a function belonging to an outward forest has
+no match with any other directed isomorphism type.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}
+\bibitem{ADM} J.-C. Aval, K. Djenabou and P. R. W. McNamara,
+\emph{Quasisymmetric functions distinguishing trees}, Algebraic
+Combinatorics \textbf{6} (2023), 595--614.
+\href{https://doi.org/10.5802/alco.273}{doi:10.5802/alco.273}.
+
+\bibitem{AS} P. Alexandersson and R. Sulzgruber,
+\emph{$P$-partitions and $p$-positivity}, International Mathematics Research
+Notices \textbf{2021}, no.~14, 10848--10907.
+\href{https://doi.org/10.1093/imrn/rnz130}{doi:10.1093/imrn/rnz130};
+\href{https://arxiv.org/abs/1807.02460v2}{arXiv:1807.02460v2}.
+
+\bibitem{CK} L. Colmenarejo and I. Klein,
+\emph{The total chromatic quasisymmetric functions of a graph}, 2026.
+\href{https://arxiv.org/abs/2601.23170v2}{arXiv:2601.23170v2}.
+
+\bibitem{GPS} M. Gillespie, J. Pappe and K. Salois,
+\emph{When is the chromatic quasisymmetric function symmetric?}, Algebraic
+Combinatorics \textbf{8} (2025), 1169--1192.
+\href{https://doi.org/10.5802/alco.448}{doi:10.5802/alco.448}.
+
+\bibitem{HT} T. Hasebe and S. Tsujie,
+\emph{Order quasisymmetric functions distinguish rooted trees},
+Journal of Algebraic Combinatorics \textbf{46} (2017), 499--515.
+\href{https://doi.org/10.1007/s10801-017-0761-7}{doi:10.1007/s10801-017-0761-7}.
+
+\bibitem{He} Z. He, \emph{A canonical rooted subcollection of the orientation
+multiset}, version 1.0, 4 December 2026.
+\href{https://doi.org/10.5281/zenodo.24807792}{doi:10.5281/zenodo.24807792}.
+\end{thebibliography}
+\noindent\copyright\ 2026 Haobo Ma and Wenlin Zhang.
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0 (Creative Commons Attribution 4.0 International).}
+\endgroup
+\end{document}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-17"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/aval-djenabou-mcnamara-2023-orientation-multiset?version=2"
+doi: "10.5281/zenodo.25322912"
+license: "CC-BY-4.0"

@@ -1,0 +1,23 @@
+{
+  "id": "aval-djenabou-mcnamara-2023-orientation-multiset",
+  "revision": 2,
+  "problem_ids": [
+    "aval-djenabou-mcnamara-2023-orientation-multiset"
+  ],
+  "topic": "Reconstructing finite undirected trees from the chromatic quasisymmetric functions of all orientations",
+  "title": "Recognition from one orientation: extending He's answer to Aval, Djenabou and McNamara",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend He (2026)'s answer to Question 5.5 of Aval, Djenabou and McNamara (2023, Section 5.4, p. 613), which asks whether the multiset of chromatic quasisymmetric functions over all orientations determines a finite undirected tree. One highest ascent coefficient distinguishes an outward orientation among all orientations of trees. We extend recognition by a single full chromatic quasisymmetric function to forests with every component oriented away from a root, even among orientations of arbitrary finite simple graphs.",
+  "summary": "The maximum first-color exponent in the leading ascent coefficient counts sources. The written proofs show single-coefficient recognition for outward trees and single-function recognition for rooted forests among all finite simple graphs. The linked Lean declaration proves tree reconstruction from the full orientation multiset.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Graph/Coloring/AvalOrientationMultiset.lean#L176"
+}
